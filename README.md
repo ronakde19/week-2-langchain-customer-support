@@ -1,39 +1,39 @@
-# 🤖 AI Customer Support Chatbot
+# 🤖 AI Customer Support Chatbot using LangChain & Google Gemini
 
-An AI-powered Customer Support Chatbot built using **LangChain**, **Google Gemini**, and **Streamlit**. The chatbot is designed to assist users by answering customer queries in a friendly, accurate, and conversational manner.
+An AI-powered Customer Support Chatbot built using **LangChain**, **Google Gemini**, and **Streamlit**. The chatbot assists users by answering customer support queries in a natural, conversational, and helpful manner.
 
-The project demonstrates the integration of **LangChain Prompt Templates**, **Google Gemini LLM**, **Output Parsers**, and **Streamlit** to build both a web-based and command-line customer support assistant.
+This project demonstrates the fundamentals of building LLM-powered applications using LangChain, including Prompt Templates, Chains, Output Parsers, and Google Gemini integration.
 
 ---
 
-# 📌 Project Overview
+## 📖 Project Overview
 
-This project simulates an AI Customer Support Executive capable of answering user queries related to products, services, FAQs, troubleshooting, and general customer assistance.
+This project simulates an AI-powered Customer Support Executive capable of answering common customer queries.
 
-The chatbot has been developed in two versions:
+It includes two different interfaces:
 
 - 💻 Command Line Interface (CLI)
 - 🌐 Streamlit Web Application
 
-The project focuses on understanding the core concepts of LangChain while building a practical AI application.
+The chatbot uses LangChain to process user input, generate prompts, communicate with Google's Gemini model, and return AI-generated responses.
 
 ---
 
-# ✨ Features
+## ✨ Features
 
-- AI-powered Customer Support Assistant
-- Google Gemini Integration
+- AI-powered customer support assistant
+- Google Gemini integration
 - LangChain Prompt Templates
 - LangChain Chains
-- Output Parsing using StrOutputParser
-- Streamlit Web Interface
-- Command Line Chatbot
-- Environment Variable Support
-- Clean and Beginner-Friendly Code
+- StrOutputParser for clean responses
+- Interactive CLI chatbot
+- Streamlit web interface
+- Environment variable support using `.env`
+- Clean and beginner-friendly project structure
 
 ---
 
-# 🛠 Tech Stack
+## 🛠 Tech Stack
 
 - Python
 - LangChain
@@ -43,13 +43,13 @@ The project focuses on understanding the core concepts of LangChain while buildi
 
 ---
 
-# 📂 Project Structure
+## 📂 Project Structure
 
-```
+```text
 customer-support-chatbot/
 │
-├── app.py
-├── cli.py
+├── app.py               # Streamlit Web Application
+├── cli.py               # Command Line Chatbot
 ├── requirements.txt
 ├── .env.example
 ├── .gitignore
@@ -58,84 +58,17 @@ customer-support-chatbot/
 
 ---
 
-# ⚙ Installation
+## ⚙️ Installation
 
-## Clone Repository
-
-```bash
-git clone # 🤖 AI Customer Support Chatbot
-
-An AI-powered Customer Support Chatbot built using **LangChain**, **Google Gemini**, and **Streamlit**. The chatbot is designed to assist users by answering customer queries in a friendly, accurate, and conversational manner.
-
-The project demonstrates the integration of **LangChain Prompt Templates**, **Google Gemini LLM**, **Output Parsers**, and **Streamlit** to build both a web-based and command-line customer support assistant.
-
----
-
-# 📌 Project Overview
-
-This project simulates an AI Customer Support Executive capable of answering user queries related to products, services, FAQs, troubleshooting, and general customer assistance.
-
-The chatbot has been developed in two versions:
-
-- 💻 Command Line Interface (CLI)
-- 🌐 Streamlit Web Application
-
-The project focuses on understanding the core concepts of LangChain while building a practical AI application.
-
----
-
-# ✨ Features
-
-- AI-powered Customer Support Assistant
-- Google Gemini Integration
-- LangChain Prompt Templates
-- LangChain Chains
-- Output Parsing using StrOutputParser
-- Streamlit Web Interface
-- Command Line Chatbot
-- Environment Variable Support
-- Clean and Beginner-Friendly Code
-
----
-
-# 🛠 Tech Stack
-
-- Python
-- LangChain
-- Google Gemini API
-- Streamlit
-- python-dotenv
-
----
-
-# 📂 Project Structure
-
-```
-customer-support-chatbot/
-│
-├── app.py
-├── cli.py
-├── requirements.txt
-├── .env.example
-├── .gitignore
-└── README.md
-```
-
----
-
-# ⚙ Installation
-
-## Clone Repository
+### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/customer-support-chatbot.git
+git clone https://github.com/ronakde19/week-2-langchain-customer-support/
 
 cd customer-support-chatbot
 ```
 
----
-
-## Create Virtual Environment
+### 2. Create a Virtual Environment
 
 Windows
 
@@ -143,15 +76,13 @@ Windows
 python -m venv venv
 ```
 
-Activate
+Activate it
 
 ```bash
 venv\Scripts\activate
 ```
 
----
-
-## Install Dependencies
+### 3. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
@@ -159,9 +90,9 @@ pip install -r requirements.txt
 
 ---
 
-# 🔑 Configure Environment Variables
+## 🔑 Environment Variables
 
-Create a `.env` file.
+Create a `.env` file inside the project directory.
 
 ```env
 GOOGLE_API_KEY=your_google_gemini_api_key
@@ -169,7 +100,7 @@ GOOGLE_API_KEY=your_google_gemini_api_key
 
 ---
 
-# ▶ Running the CLI Version
+## ▶️ Running the CLI Chatbot
 
 ```bash
 python cli.py
@@ -177,38 +108,40 @@ python cli.py
 
 Example
 
-```
+```text
 You: How can I reset my password?
 
 Bot:
-You can reset your password by visiting the Account Settings page...
+To reset your password, visit the login page and click on "Forgot Password." Follow the instructions sent to your registered email.
 ```
 
 Type
 
-```
+```text
 exit
 ```
 
-to stop the chatbot.
+to close the chatbot.
 
 ---
 
-# 🌐 Running the Streamlit Application
+## 🌐 Running the Streamlit Application
 
 ```bash
 streamlit run app.py
 ```
 
-The application will launch in your browser where users can enter their queries through a simple interface.
+The application will launch in your browser.
+
+Simply enter your customer support question in the input field to receive an AI-generated response.
 
 ---
 
-# ⚙ How It Works
+## ⚙️ How It Works
 
-The chatbot follows the LangChain execution pipeline:
+The chatbot processes requests using the following LangChain pipeline:
 
-```
+```text
 User Query
      │
      ▼
@@ -224,21 +157,21 @@ Output Parser
 Customer Support Response
 ```
 
-The processing chain is created using:
+The pipeline is created using:
 
 ```python
 chain = prompt | llm | output_parser
 ```
 
-Each component performs a specific task before passing the output to the next component.
+Each component performs one task and passes its output to the next component in the chain.
 
 ---
 
-# 📚 LangChain Concepts Used
+## 📚 LangChain Concepts Used
 
 - ChatPromptTemplate
-- System Message
-- User Message
+- System Messages
+- User Messages
 - Prompt Variables
 - Chains
 - StrOutputParser
@@ -247,247 +180,68 @@ Each component performs a specific task before passing the output to the next co
 
 ---
 
-# 💬 Sample Queries
+## 💬 Sample Customer Queries
 
-- How do I reset my password?
-- What are your working hours?
-- How can I contact customer support?
-- What payment methods do you accept?
-- How can I cancel my order?
+- How can I reset my password?
+- What payment methods do you support?
+- How do I cancel my subscription?
 - What is your refund policy?
+- How can I contact customer support?
+- What are your business hours?
 
 ---
 
-# 📸 Application Preview
-
-### Streamlit Interface
-
-Simple web interface allowing users to ask customer support questions.
-
-### CLI Interface
-
-Interactive terminal-based chatbot for customer support conversations.
-
----
-
-# 🚀 Future Enhancements
+## 🚀 Future Improvements
 
 - Conversation Memory
 - Chat History
-- Authentication
-- Multi-page Streamlit UI
-- FAQ Knowledge Base
-- PDF & Document Chat
-- Retrieval-Augmented Generation (RAG)
-- Voice-Based Customer Support
+- ChatGPT-style Streamlit Interface
+- Multiple LLM Support
+- PDF Chatbot using RAG
+- Knowledge Base Integration
+- Voice-based Customer Support
 - Database Integration
 - Multi-language Support
 
 ---
 
-# 🎯 Learning Outcomes
-
-Through this project, I learned:
-
-- Building AI applications using LangChain
-- Integrating Google Gemini with Python
-- Creating Prompt Templates
-- Building Chains
-- Using Output Parsers
-- Managing API Keys with Environment Variables
-- Developing CLI and Web-based AI Applications
-
----
-
-# 👨‍💻 Author
-
-**Ronak De**
-
-B.Tech Computer Science Engineering Student
-
-Currently learning Generative AI, LangChain, RAG, AI Agents, and LLM Application Development.
-
----
-
-## ⭐ If you found this project useful, feel free to star the repository.
-
-cd customer-support-chatbot
-```
-
----
-
-## Create Virtual Environment
-
-Windows
-
-```bash
-python -m venv venv
-```
-
-Activate
-
-```bash
-venv\Scripts\activate
-```
-
----
-
-## Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
----
-
-# 🔑 Configure Environment Variables
-
-Create a `.env` file.
-
-```env
-GOOGLE_API_KEY=your_google_gemini_api_key
-```
-
----
-
-# ▶ Running the CLI Version
-
-```bash
-python cli.py
-```
-
-Example
-
-```
-You: How can I reset my password?
-
-Bot:
-You can reset your password by visiting the Account Settings page...
-```
-
-Type
-
-```
-exit
-```
-
-to stop the chatbot.
-
----
-
-# 🌐 Running the Streamlit Application
-
-```bash
-streamlit run app.py
-```
-
-The application will launch in your browser where users can enter their queries through a simple interface.
-
----
-
-# ⚙ How It Works
-
-The chatbot follows the LangChain execution pipeline:
-
-```
-User Query
-     │
-     ▼
-Prompt Template
-     │
-     ▼
-Google Gemini LLM
-     │
-     ▼
-Output Parser
-     │
-     ▼
-Customer Support Response
-```
-
-The processing chain is created using:
-
-```python
-chain = prompt | llm | output_parser
-```
-
-Each component performs a specific task before passing the output to the next component.
-
----
-
-# 📚 LangChain Concepts Used
-
-- ChatPromptTemplate
-- System Message
-- User Message
-- Prompt Variables
-- Chains
-- StrOutputParser
-- LLM Integration
-- Environment Variables
-
----
-
-# 💬 Sample Queries
-
-- How do I reset my password?
-- What are your working hours?
-- How can I contact customer support?
-- What payment methods do you accept?
-- How can I cancel my order?
-- What is your refund policy?
-
----
-
-# 📸 Application Preview
+## 📸 Screenshots
 
 ### Streamlit Interface
 
-Simple web interface allowing users to ask customer support questions.
+> Add a screenshot of your Streamlit chatbot here.
 
 ### CLI Interface
 
-Interactive terminal-based chatbot for customer support conversations.
+> Add a screenshot of your terminal chatbot here.
 
 ---
 
-# 🚀 Future Enhancements
-
-- Conversation Memory
-- Chat History
-- Authentication
-- Multi-page Streamlit UI
-- FAQ Knowledge Base
-- PDF & Document Chat
-- Retrieval-Augmented Generation (RAG)
-- Voice-Based Customer Support
-- Database Integration
-- Multi-language Support
-
----
-
-# 🎯 Learning Outcomes
+## 📚 What I Learned
 
 Through this project, I learned:
 
-- Building AI applications using LangChain
-- Integrating Google Gemini with Python
+- Building LLM-powered applications with LangChain
+- Integrating Google Gemini API
 - Creating Prompt Templates
-- Building Chains
+- Building LangChain Chains
 - Using Output Parsers
-- Managing API Keys with Environment Variables
-- Developing CLI and Web-based AI Applications
+- Managing API keys with environment variables
+- Developing CLI applications
+- Building web applications using Streamlit
 
 ---
 
-# 👨‍💻 Author
+## 👨‍💻 Author
 
 **Ronak De**
 
-B.Tech Computer Science Engineering Student
+B.Tech Computer Science Engineering
 
-Currently learning Generative AI, LangChain, RAG, AI Agents, and LLM Application Development.
+Passionate about Artificial Intelligence, Generative AI, LangChain, AI Agents, and Full-Stack AI Application Development.
 
 ---
 
-## ⭐ If you found this project useful, feel free to star the repository.
+## ⭐ Support
+
+If you found this project helpful, consider giving the repository a ⭐ on GitHub.
